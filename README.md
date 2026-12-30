@@ -4,7 +4,7 @@
 | Device | Codename | Maintainer | Last build |
 |---|---|---|---|
 | itel RS4 | S666LN | [putraaxzy](https://github.com/putraaxzy) | [2026-12-28](changelogs/S666LN.md) |
-| Infinix Hot 50 4G | X6882 | [jvaswb](https://github.com/jvaswb) | - |
+| Infinix Hot 50 4G | X6882 | [jvaswb](https://github.com/jvaswb) | [2026-12-30](changelogs/X6882.md) |
 <!-- /devices -->
 
 ## Minimum requirements
